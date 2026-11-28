@@ -84,40 +84,40 @@ Sunday                   229 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 10 hrs 4 mins       ████████████░░░░░░░░░░░░░   48.57 % 
-Other                    4 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
-Python                   2 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-TypeScript               1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Markdown                 9 hrs 23 mins       █████████████░░░░░░░░░░░░   51.63 % 
+Other                    4 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
+Python                   2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
+JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+HTML                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 🔥 Editors: 
-Codex Vscode             15 hrs 39 mins      ███████████████████░░░░░░   75.40 % 
-VS Code                  4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   20.68 % 
-Claude Code              48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Codex Vscode             13 hrs 9 mins       ██████████████████░░░░░░░   72.27 % 
+VS Code                  4 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   23.25 % 
+Claude Code              48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
 
 💻 Operating System: 
-Windows                  20 hrs 45 mins      █████████████████████████   100.00 % 
+Windows                  18 hrs 12 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 45 mins (100.0%)
+⏱ AI Coding Time: 18 hrs 12 mins (100.0%)
 
-✍️ 20,002 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 17,242 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 54,689,485 Input Tokens, 4,594,078 Output Tokens
+🔤 46,145,836 Input Tokens, 3,994,805 Output Tokens
 
-💵 $2951.41 Estimated AI Cost This Week
+💵 $2905.79 Estimated AI Cost This Week
 
-🧠 104 AI Sessions, 245 AI Prompts
+🧠 79 AI Sessions, 180 AI Prompts
 
-DeepSeek                 17,313 lines        █████████████████████░░░░   84.66 % 
-GPT                      3,137 lines         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+DeepSeek                 17,305 lines        █████████████████████████   98.06 % 
+GPT                      342 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,505 characters per prompt
+📚 Verbose Prompter — average 4,842 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -135,7 +135,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:33:26 UTC
+ Last Updated on 28/11/2026 23:49:39 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
