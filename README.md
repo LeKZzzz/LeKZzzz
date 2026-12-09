@@ -84,19 +84,41 @@ Sunday                   235 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 2 mins         █████████████████████████   100.00 % 
+Markdown                 6 hrs 51 mins       ██████████████░░░░░░░░░░░   55.02 % 
+Other                    2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   22.30 % 
+JavaScript               1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
+Python                   42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+PowerShell               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
 
 🔥 Editors: 
-Codex Vscode             3 mins              █████████████████████████   100.00 % 
+Codex Vscode             12 hrs 12 mins      ████████████████████████░   97.90 % 
+VS Code                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  12 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 12 hrs 28 mins (100.0%)
+
+✍️ 5,288 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 20,122,433 Input Tokens, 1,412,072 Output Tokens
+
+💵 $703.99 Estimated AI Cost This Week
+
+🧠 58 AI Sessions, 145 AI Prompts
+
+GPT                      3,931 lines         ██████████████████░░░░░░░   72.18 % 
+DeepSeek                 1,515 lines         ███████░░░░░░░░░░░░░░░░░░   27.82 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 2,477 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -112,7 +134,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:11:17 UTC
+ Last Updated on 09/12/2026 03:51:11 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
