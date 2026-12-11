@@ -60,20 +60,20 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                95 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
-🌆 Daytime                300 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-🌃 Evening                829 commits         ████████████░░░░░░░░░░░░░   48.76 % 
-🌙 Night                  476 commits         ███████░░░░░░░░░░░░░░░░░░   28.00 % 
+🌞 Morning                95 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
+🌆 Daytime                300 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
+🌃 Evening                829 commits         ████████████░░░░░░░░░░░░░   48.74 % 
+🌙 Night                  477 commits         ███████░░░░░░░░░░░░░░░░░░   28.04 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   240 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Tuesday                  240 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Wednesday                270 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-Thursday                 241 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.18 % 
-Friday                   266 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-Saturday                 208 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Monday                   240 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Tuesday                  240 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Wednesday                270 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+Thursday                 241 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
+Friday                   267 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+Saturday                 208 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
 Sunday                   235 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
 ```
 
@@ -84,39 +84,39 @@ Sunday                   235 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 4 hrs 41 mins       █████████████░░░░░░░░░░░░   51.36 % 
-Other                    2 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
-JavaScript               1 hr 34 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
-PowerShell               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+Markdown                 3 hrs 18 mins       ███████████░░░░░░░░░░░░░░   42.70 % 
+Other                    2 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   30.16 % 
+JavaScript               1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
+PowerShell               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
 
 🔥 Editors: 
-Codex Vscode             8 hrs 54 mins       ████████████████████████░   97.53 % 
-VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Codex Vscode             7 hrs 31 mins       ████████████████████████░   97.09 % 
+VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
 
 💻 Operating System: 
-Windows                  9 hrs 7 mins        █████████████████████████   100.00 % 
+Windows                  7 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 7 mins (100.0%)
+⏱ AI Coding Time: 7 hrs 44 mins (100.0%)
 
-✍️ 3,821 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,546 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 10,302,248 Input Tokens, 997,975 Output Tokens
+🔤 9,847,392 Input Tokens, 880,721 Output Tokens
 
-💵 $313.88 Estimated AI Cost This Week
+💵 $208.04 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 103 AI Prompts
+🧠 42 AI Sessions, 98 AI Prompts
 
-GPT                      3,469 lines         ██████████████████████░░░   89.66 % 
-DeepSeek                 400 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+GPT                      3,469 lines         ████████████████████████░   96.52 % 
+DeepSeek                 125 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,687 characters per prompt
+📚 Verbose Prompter — average 2,823 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -134,7 +134,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 07:45:47 UTC
+ Last Updated on 11/12/2026 09:20:08 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
